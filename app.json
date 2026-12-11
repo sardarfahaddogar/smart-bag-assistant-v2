@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Smart Bag Assistant",
+    "slug": "smart-bag-assistant",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#03050B",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.fahadmehmooddogar.smartbagassistant",
+      "buildNumber": "1",
+      "backgroundColor": "#03050B",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Smart Bag Assistant uses the camera to photograph your timetable so it can be read into your class list.",
+        "NSPhotoLibraryUsageDescription": "Smart Bag Assistant reads a timetable picture you choose from your photos so it can be read into your class list."
+      }
+    },
+    "android": {
+      "package": "com.fahadmehmooddogar.smartbagassistant",
+      "versionCode": 1,
+      "backgroundColor": "#03050B",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F3F6FB",
+          "image": "./assets/splash-light.png",
+          "resizeMode": "contain",
+          "imageWidth": 340,
+          "dark": {
+            "image": "./assets/splash-dark.png",
+            "backgroundColor": "#03050B"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#38BDF8"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Smart Bag Assistant reads a timetable picture you choose from your photos.",
+          "cameraPermission": "Smart Bag Assistant uses the camera to photograph your timetable."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Smart Bag Assistant uses the camera to take your progress photos and to photograph your timetable.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
+  }
+}
